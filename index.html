@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow | To-do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header><p class="eyebrow">MY WORKSPACE</p><h1>TaskFlow</h1><p class="muted">A little progress every day adds up.</p></header>
+    <form id="task-form" class="task-form">
+      <input id="task-input" type="text" placeholder="What needs to get done?" aria-label="New task" required maxlength="90">
+      <button type="submit">Add task</button>
+    </form>
+    <section class="toolbar">
+      <span id="task-count">0 tasks</span>
+      <div class="filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="active">Active</button>
+        <button class="filter" data-filter="done">Completed</button>
+      </div>
+    </section>
+    <ul id="task-list" class="task-list"></ul>
+    <p id="empty-state" class="empty">No tasks here yet. Add one above!</p>
+    <footer>Tasks are saved in your browser automatically.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,15 +1,15 @@
-# Frontend Mini Projects
+# TaskFlow — To-do List
 
-Three beginner-friendly projects made with HTML, CSS and vanilla JavaScript.
+A responsive task manager built with HTML, CSS and vanilla JavaScript.
 
-## Projects
-1. **TaskFlow** — to-do list with filters and localStorage.
-2. **QuickQuiz** — multiple-choice quiz with scoring and feedback.
-3. **PocketPlan** — income and expense tracker with balance calculations.
+## Features
+- Add and delete tasks
+- Mark tasks as completed
+- Filter all, active and completed tasks
+- Save tasks with browser localStorage
 
-Each project is self-contained. Open its `index.html` file in a browser to run it.
+## Run locally
+Open `index.html` in your browser. No installation or API key is required.
 
-## Suggested next improvements
-- Add your own colours, logo and sample data.
-- Add screenshots to each project README.
-- Try adding one feature yourself before presenting the project in an interview.
+## Concepts practised
+DOM manipulation, events, arrays, objects, filtering, and localStorage.
