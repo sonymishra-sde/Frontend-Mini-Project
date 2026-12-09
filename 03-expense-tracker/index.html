@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PocketPlan | Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header><p class="eyebrow">PERSONAL FINANCE</p><h1>PocketPlan</h1><p class="sub">Know where your money goes.</p></header>
+    <section class="summary">
+      <div><span>Total balance</span><strong id="balance">₹0.00</strong></div>
+      <div><span>Income</span><strong id="income" class="positive">₹0.00</strong></div>
+      <div><span>Expenses</span><strong id="expense" class="negative">₹0.00</strong></div>
+    </section>
+    <section class="panel">
+      <h2>Add a transaction</h2>
+      <form id="transaction-form">
+        <label>Description<input id="description" placeholder="e.g. Groceries" maxlength="50" required></label>
+        <div class="form-row">
+          <label>Amount (₹)<input id="amount" type="number" min="0.01" step="0.01" placeholder="500" required></label>
+          <label>Type<select id="type"><option value="expense">Expense</option><option value="income">Income</option></select></label>
+        </div>
+        <button type="submit">Add transaction</button>
+      </form>
+    </section>
+    <section class="history"><h2>Recent transactions</h2><ul id="transaction-list"></ul><p id="empty">Your transactions will appear here.</p></section>
+    <footer>Demo app · Data stays in this browser.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
