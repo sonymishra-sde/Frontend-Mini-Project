@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuickQuiz | JavaScript Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <p class="tag">TEST YOUR KNOWLEDGE</p>
+    <h1>QuickQuiz</h1>
+    <div class="progress"><div id="progress-fill"></div></div>
+    <p id="question-number" class="muted">Question 1 of 5</p>
+    <h2 id="question">Loading question...</h2>
+    <div id="answers" class="answers"></div>
+    <p id="feedback" aria-live="polite"></p>
+    <div class="bottom"><span id="score">Score: 0</span><button id="next-btn" disabled>Next question</button></div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
